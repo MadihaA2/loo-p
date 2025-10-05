@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loops, Methods and Switch Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f8;
+      text-align: center;
+      margin-top: 50px;
+    }
+    h1 {
+      color: #333;
+    }
+    input, select {
+      padding: 8px;
+      margin: 5px;
+      font-size: 16px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #45a049;
+    }
+    #output {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #222;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🔁 Loop, Method & Switch Example</h1>
+  <p>Enter a number and choose an operation:</p>
+
+  <input type="number" id="userNumber" placeholder="Enter a number">
+  <select id="choice">
+    <option value="1">Print Numbers using Loop</option>
+    <option value="2">Find Even or Odd using Method</option>
+    <option value="3">Check Grade using Switch</option>
+  </select>
+  <br>
+  <button onclick="performAction()">Run</button>
+
+  <div id="output"></div>
+
+  <script>
+    // ✅ Function (method) that checks if a num
